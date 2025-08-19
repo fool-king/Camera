@@ -1,0 +1,17 @@
+# Ignore build directories
+build-*/
+
+# Ignore Qt Creator user settings
+*.pro.user
+*.pro.user.*
+
+# Ignore compiled files
+*.exe
+*.dll
+*.obj
+*.pdb
+*.ilk
+
+# Ignore debug/release folders
+debug/
+release/
